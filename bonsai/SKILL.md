@@ -1,11 +1,9 @@
 ---
-name: abstract
-description: A skill for come up with an abstraction.
+name: bonsai
+description: Refactor code by introducing an abstraction
 user-invocable: true
 argument-hint: Target files
 ---
-
-## Planning a new abstraction
 
 <target-files>
 $ARGUMENTS
@@ -14,8 +12,7 @@ $ARGUMENTS
 
 ### Step 1: Look for the commonalities
 
-Look for similar concepts that could be generalized across multiple files.
-Don't try to just extract common utilities that share similar signatures. Rather, try to find the underlying constructs that are common to the target files, even if they have different signatures/implementations.
+Look for similar concepts that appear multiple times across the target files. Don't try to just extract common utilities that share similar signatures. Rather, try to find the underlying constructs that are common to the target files, even if they have different signatures/implementations.
 
 ### Step 2: Look for the differences
 
@@ -28,7 +25,7 @@ If the underlying intent is the same but it is expressed in different ways:
 - if the code could be unified without changing its behavior, plan to unify the code.
 - if unifying the code would result in a behavioral change, ask the user whether the change is acceptable.
 
-### Step 4: Come up with an abstraction
+### Step 4: Design an abstraction
 
 Then, think hard to come up with an abstraction that is capable of expressing the original usecases.
 
