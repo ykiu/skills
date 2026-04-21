@@ -1,14 +1,26 @@
 ---
 name: bonsai
-description: Refactor code by introducing an abstraction
+description: Fix redundancies across the codebase
 user-invocable: true
 argument-hint: Target files
 ---
+
+A redundancy is a notion expressed in multiple ways across the codebase.
+Find and fix a redundancy by following the steps below.
+
+### Step 0: Look for target files
+
+Target files may or may not be explicitly provided as arguments.
 
 <target-files>
 $ARGUMENTS
 
 </target-files>
+
+If not provided, list files that potentially have redundancy. Redundancy often appears in:
+
+- Implementations of the same interface
+- Backend and frontend code concerned with the same type of object/model/table
 
 ### Step 1: Look for the commonalities
 
