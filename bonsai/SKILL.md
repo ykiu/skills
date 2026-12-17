@@ -2,6 +2,7 @@
 name: bonsai
 description: Fix redundancies across the codebase
 user-invocable: true
+disable-model-invocation: true
 argument-hint: Target files
 ---
 
